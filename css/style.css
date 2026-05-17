@@ -1,0 +1,177 @@
+/* =======================================
+   全局样式
+   ======================================= */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  background-color: #f0f4f8; /* 可换为背景图片 */
+  color: #333;
+  font-size: 18px; /* 基础字体加大，占满页面效果 */
+}
+
+/* =======================================
+   欢迎语
+   ======================================= */
+.welcome {
+  text-align: center;
+  font-size: 28px; /* 欢迎语字体大 */
+  color: #007bff;  /* 蓝色字体 */
+  padding: 20px 0;
+  font-weight: bold;
+}
+
+/* =======================================
+   导航栏
+   ======================================= */
+header {
+  background-color: #f0f4f8;
+  padding: 10px 0;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav li {
+  margin: 0 60px; /* 导航栏间距加大 */
+}
+
+.nav a {
+  text-decoration: none;
+  color: #007bff; /* 蓝色字体 */
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+/* =======================================
+   个人简介模块（首页 & 英文版）
+   ======================================= */
+.intro {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.intro .left {
+  flex: 2;
+}
+
+.intro .right {
+  flex: 1;
+  text-align: center;
+}
+
+/* 姓名艺术字体 */
+.name {
+  font-family: 'Dancing Script', cursive;
+  font-size: 32px;
+  color: #333;
+}
+
+.info {
+  font-size: 18px;
+}
+
+/* 头像样式：长方形 */
+.avatar {
+  width: 250px; /* 宽度增大 */
+  height: auto;  /* 高度自适应保持长方形比例 */
+  border-radius: 0; /* 长方形，去掉圆角 */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* 子标题和横线分割 */
+.intro h3 {
+  margin-bottom: 5px;
+}
+
+.intro hr {
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+}
+
+/* 列表样式 */
+.intro ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+/* =======================================
+   科研页面样式
+   ======================================= */
+.research-list {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.research-list h1 {
+  font-size: 28px;
+  color: #333;
+}
+
+.research-list hr {
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+.research-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.research-list li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* 论文链接样式 */
+.research-list a {
+  text-decoration: none;
+  color: #007bff; /* 蓝色链接 */
+}
+
+.research-list a:hover {
+  text-decoration: underline;
+}
+
+/* =======================================
+   Footer
+   ======================================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f0f4f8;
+  margin-top: 50px;
+}
+
+/* =======================================
+   响应式布局
+   ======================================= */
+@media (max-width: 768px) {
+  /* 个人简介模块换行 */
+  .intro {
+    flex-direction: column;
+    align-items: center;
+  }
+  .intro .left {
+    text-align: center;
+  }
+  /* 导航栏间距缩小 */
+  .nav li {
+    margin: 0 30px;
+  }
+}
